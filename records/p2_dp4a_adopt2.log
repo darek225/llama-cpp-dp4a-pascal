@@ -1,0 +1,156 @@
+bench parse fail prod q8_0 8192 [Errno 2] No such file or directory: '/tmp/bench_prod_q8_0_8192.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-prod-q8_0-8192",
+ "tg128_tps": 0
+}
+--- ornith prod q8_0 d8192: 0
+bench parse fail prod q8_0 16384 [Errno 2] No such file or directory: '/tmp/bench_prod_q8_0_16384.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-prod-q8_0-16384",
+ "tg128_tps": 0
+}
+--- ornith prod q8_0 d16384: 0
+bench parse fail prod q4_0 8192 [Errno 2] No such file or directory: '/tmp/bench_prod_q4_0_8192.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-prod-q4_0-8192",
+ "tg128_tps": 0
+}
+--- ornith prod q4_0 d8192: 0
+bench parse fail prod q4_0 16384 [Errno 2] No such file or directory: '/tmp/bench_prod_q4_0_16384.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-prod-q4_0-16384",
+ "tg128_tps": 0
+}
+--- ornith prod q4_0 d16384: 0
+bench parse fail port q8_0 8192 [Errno 2] No such file or directory: '/tmp/bench_port_q8_0_8192.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-port-q8_0-8192",
+ "tg128_tps": 0
+}
+--- ornith port q8_0 d8192: 0
+bench parse fail port q8_0 16384 [Errno 2] No such file or directory: '/tmp/bench_port_q8_0_16384.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-port-q8_0-16384",
+ "tg128_tps": 0
+}
+--- ornith port q8_0 d16384: 0
+bench parse fail port q4_0 8192 [Errno 2] No such file or directory: '/tmp/bench_port_q4_0_8192.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-port-q4_0-8192",
+ "tg128_tps": 0
+}
+--- ornith port q4_0 d8192: 0
+bench parse fail port q4_0 16384 [Errno 2] No such file or directory: '/tmp/bench_port_q4_0_16384.json' tal VRAM: 8084 MiB):
+ggml_cuda_init: driver 13.0, runtime 12.8
+  Device 0: NVIDIA GeForce GTX 1070 Ti, compute capability 6.1, VMM: yes, VRAM: 8084 MiB
+error: invalid parameter for argument: --output
+
+{
+ "cfg": "dp4a-port-adopt-bench",
+ "ts": "2026-12-23T01:21:41-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "ornith-port-q4_0-16384",
+ "tg128_tps": 0
+}
+--- ornith port q4_0 d16384: 0
+{
+ "cfg": "dp4a-port-quality-qwen4",
+ "tasks": {
+  "E1": {
+   "score": 1.0,
+   "note": "4/4",
+   "decode_tps": 25.667711912935122,
+   "elapsed": 9.6
+  },
+  "E2": {
+   "score": 1.0,
+   "note": "4/4",
+   "decode_tps": 25.456343677287897,
+   "elapsed": 12.2
+  },
+  "E3": {
+   "score": 1.0,
+   "note": "2/2",
+   "decode_tps": 25.65107033708174,
+   "elapsed": 16.8
+  },
+  "E4": {
+   "score": 0.0,
+   "note": "answer: ''",
+   "elapsed": 4.6
+  },
+  "R1": {
+   "score": 1.0,
+   "note": "facts 6/6, sentences 3",
+   "elapsed": 8.2
+  },
+  "R2": {
+   "score": 1.0,
+   "note": "checks [True, True, True]",
+   "elapsed": 9.9
+  }
+ },
+ "quality_total": 5.0,
+ "quality_max": 6.0,
+ "cpu": "CPU_3900",
+ "ram_mts": 2800
+}
+QUALITY PORTED QWEN4: 5.0 / 6.0
+ADOPT2 DONE

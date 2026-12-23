@@ -1,0 +1,35 @@
+=== build prod-8fc9d4a 2026-12-23T01:05:19-05:00
+{
+ "cfg": "dp4a-port-adopt",
+ "ts": "2026-12-23T01:12:17-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "qwen4-prod-8fc9d4a",
+ "result": "PASS",
+ "decode512_tps_r1": 24.51,
+ "decode512_tps": 24.38,
+ "det_identical": true,
+ "det_hash": "960e658b2f8b21f3",
+ "needle_tokens": 64802,
+ "decode_tps_at_64k": 17.32,
+ "needle_answer_head": "The helper function is **zwq_orbit_decay** and the value of "
+}
+--- prod-8fc9d4a: decode512=24.38 det=True needle=PASS at64k=17.32
+=== build port-f54e17733 2026-12-23T01:12:21-05:00
+{
+ "cfg": "dp4a-port-adopt",
+ "ts": "2026-12-23T01:19:14-05:00",
+ "cpu": "CPU_3900",
+ "ram_mts": 2800,
+ "leg": "qwen4-port-f54e17733",
+ "result": "PASS",
+ "decode512_tps_r1": 25.62,
+ "decode512_tps": 26.19,
+ "det_identical": true,
+ "det_hash": "960e658b2f8b21f3",
+ "needle_tokens": 64802,
+ "decode_tps_at_64k": 24.22,
+ "needle_answer_head": "The helper function is **zwq_orbit_decay**, and the value of"
+}
+--- port-f54e17733: decode512=26.19 det=True needle=PASS at64k=24.22
+ADOPT QWEN4 DONE
